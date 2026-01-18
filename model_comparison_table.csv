@@ -1,0 +1,6 @@
+Model,R² Score,RMSE,MAE,MAPE (%),Accuracy Score (%),Recommendation
+Linear Regression,0.905,724.32,535.59,11.22,88.78,Best R² (best overall fit) | Best RMSE (lowest absolute error) | Excellent performance
+Gradient Boosting,0.847,920.66,595.81,10.78,89.22,Best MAPE (lowest percentage error) | Good performance
+Prophet,0.765,1151.8,939.88,22.1,77.9,Acceptable performance
+Moving Average,0.718,1260.67,1005.76,22.44,77.56,Acceptable performance
+SARIMAX,-10.257,7970.69,6975.29,160.43,-60.43,Needs improvement
